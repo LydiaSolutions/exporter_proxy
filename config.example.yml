@@ -29,7 +29,8 @@ error_log:
 #   included files (sorted by name), then later include directories, then inline
 #   entries in the main config.
 exporters:
-  include: /etc/exporter_proxy/exporters.d
+  # Create the include directory before uncommenting this line.
+  # include: /etc/exporter_proxy/exporters.d
   node_exporter:
     path: "/node_exporter/metrics"
     url: "http://127.0.0.1:9100/metrics"
